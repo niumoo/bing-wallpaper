@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-17 | [第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-16 | [日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-15 | [圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
