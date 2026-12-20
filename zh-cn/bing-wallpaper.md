@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-21 | [梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-20 | [哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-19 | [两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
