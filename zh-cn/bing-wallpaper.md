@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-29 | [巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-28 | [萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)](https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-27 | [北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
