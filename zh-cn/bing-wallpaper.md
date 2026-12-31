@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2027-01-01 | [在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-31 | [跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-30 | [卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
